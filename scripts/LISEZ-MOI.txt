@@ -1,0 +1,1 @@
+Écrivez dans ce dossier vos scripts extraire_*.sh, extraire_depts.php, generer_fiches.php et votre fiche.css.
